@@ -6,16 +6,14 @@
 <p align="center">
   <a href="https://github.com/ammarzxi">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="mailto:YOUR_CONTACT_EMAIL">Email</a>
+  <a href="mailto:hello.ammardev@gmail.com">Email</a>
 </p>
 
 ## About
 
-I'm Ammar, a self-taught developer who likes understanding how software works and turning ideas into working products.
+I'm Ammar, a self-taught full-stack developer who enjoys learning by building and turning ideas into practical web applications.
 
-I learn by building: designing the data flow, connecting the frontend to the backend, and figuring out the details that make an application hold together.
-
-Currently focused on full-stack development, backend engineering, and writing software that's clear and maintainable.
+I like working across the stack, from creating user-facing interfaces to building the APIs and data models that power them. I focus on understanding the tools I use and improving through projects that solve real problems.
 
 ## Stack
 
@@ -40,7 +38,7 @@ Currently focused on full-stack development, backend engineering, and writing so
   </a>
 </p>
 
-A YouTube note-taking application with video watching, notes, search, and collections.
+A YouTube note-taking application with video playback, timestamped notes, search, and collections.
 
 <sub>JavaScript · Next.js · Supabase</sub>
 
@@ -50,7 +48,7 @@ A YouTube note-taking application with video watching, notes, search, and collec
   </a>
 </p>
 
-A community platform with user authentication, community creation, and membership management.
+A community platform with authentication, community creation, and membership management.
 
 <sub>JavaScript · React · Django · PostgreSQL</sub>
 
@@ -60,24 +58,31 @@ A community platform with user authentication, community creation, and membershi
   </a>
 </p>
 
-A webhook management system covering ingestion, persistence, destination management, replay processing, and live event updates.
+A webhook management system for receiving events, managing destinations, replaying deliveries, and tracking live updates.
 
 <sub>JavaScript · Express · PostgreSQL · Redis · BullMQ</sub>
 
-## Currently exploring
+## Areas of interest
 
-- Backend architecture and system design
-- Database design and query performance
-- Authentication and application security
+- Frontend development and user interfaces
+- Backend development and API design
+- Databases and data modelling
+- System design and software architecture
 - Data structures and algorithms
-- Reliable APIs and asynchronous workflows
+- AI integration
 
 ## Outside of code
 
-Drawing, exploring new interests, and occasionally getting into things completely unrelated to programming.
+Drawing, gaming, exploring different interests, and occasionally getting curious about things completely unrelated to technology.
+
+## Get in touch
+
+Open to junior full-stack opportunities, internships, collaborations, and interesting technical discussions.
+
+<a href="mailto:hello.ammardev@gmail.com">hello.ammardev@gmail.com</a>
 
 ---
 
 <p align="center">
-  <sub>Always learning. Always building.</sub>
+  <sub>Always curious. Always learning. Always building.</sub>
 </p>
