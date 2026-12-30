@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">ammar</title>
+<desc id="desc">Minimal dark banner displaying the name ammar in lowercase.</desc>
+<rect width="1200" height="220" rx="16" fill="#101216"/>
+<text x="72" y="139" fill="#F2F4F8" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="600" letter-spacing="-3">ammar</text>
+<rect x="73" y="164" width="42" height="3" rx="1.5" fill="#398BFF"/>
+</svg>
