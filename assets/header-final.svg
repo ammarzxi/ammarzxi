@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">ammar</title>
+<desc id="desc">Dark minimalist banner with a subtle technical grid and blue line details.</desc>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#252B35" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="blueLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#398BFF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#398BFF" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#398BFF" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="220" rx="16" fill="#101216"/>
+<rect width="1200" height="220" rx="16" fill="url(#grid)" opacity=".8"/>
+<path d="M0 24H1200M0 196H1200" stroke="#252B35" stroke-width="1"/>
+<path d="M0 197H650" stroke="url(#blueLine)" stroke-width="2"/>
+<g fill="none" stroke="#398BFF" stroke-width="1.2" opacity=".35">
+  <path d="M770 220L990 0H1200"/>
+  <path d="M890 220L1110 0H1200"/>
+  <path d="M1010 220L1200 30"/>
+  <path d="M820 170H1200M860 130H1200M900 90H1200M940 50H1200"/>
+</g>
+<g fill="#398BFF" opacity=".8">
+  <circle cx="990" cy="0" r="3"/><circle cx="1110" cy="0" r="3"/><circle cx="1010" cy="220" r="3"/>
+</g>
+<text x="72" y="139" fill="#F2F4F8" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="600" letter-spacing="-3">ammar</text>
+<rect x="73" y="164" width="42" height="3" rx="1.5" fill="#398BFF"/>
+</svg>
