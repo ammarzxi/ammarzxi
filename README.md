@@ -1,6 +1,6 @@
 <!-- Profile README for github.com/ammarzxi -->
 <p align="center">
-  <img src="./assets/header-minimal.svg" alt="ammar" width="100%"/>
+  <img src="./assets/header-final.svg" alt="ammar" width="100%"/>
 </p>
 
 <p align="center">
