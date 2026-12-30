@@ -1,7 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
 <title id="title">ammar</title>
-<desc id="desc">Minimal dark banner displaying the name ammar in lowercase.</desc>
+<desc id="desc">Minimal charcoal banner with lowercase ammar lettering and subtle blue linework.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#252A33" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#398BFF" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#398BFF" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#398BFF" stop-opacity="0"/>
+  </linearGradient>
+</defs>
 <rect width="1200" height="220" rx="16" fill="#101216"/>
+<rect width="1200" height="220" rx="16" fill="url(#grid)" opacity=".62"/>
+<path d="M0 184H1200" stroke="#252A33" stroke-width="1"/>
+<path d="M0 185H690" stroke="url(#fade)" stroke-width="2"/>
+<path d="M760 0V220M800 0V220M840 0V220M880 0V220M920 0V220M960 0V220M1000 0V220M1040 0V220M1080 0V220M1120 0V220M1160 0V220" stroke="#252A33" stroke-width="1" opacity=".45"/>
+<path d="M760 176L900 36H1200M850 220L1070 0M1010 220L1200 30" fill="none" stroke="#398BFF" stroke-width="1" opacity=".22"/>
+<path d="M875 36H1200M900 76H1200M940 116H1200M980 156H1200" fill="none" stroke="#303846" stroke-width="1" opacity=".65"/>
+<circle cx="900" cy="36" r="3" fill="#398BFF" opacity=".8"/>
+<circle cx="1070" cy="0" r="3" fill="#398BFF" opacity=".65"/>
+<circle cx="1010" cy="220" r="3" fill="#398BFF" opacity=".65"/>
 <text x="72" y="139" fill="#F2F4F8" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="600" letter-spacing="-3">ammar</text>
 <rect x="73" y="164" width="42" height="3" rx="1.5" fill="#398BFF"/>
 </svg>
