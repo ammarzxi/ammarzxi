@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Relay: Webhook ingestion, replay & live events">
+<rect x="1" y="1" width="898" height="148" rx="12" fill="#14171D" stroke="#303642"/><rect x="1" y="1" width="4" height="148" rx="2" fill="#398BFF"/>
+<text x="30" y="38" fill="#7E899B" font-family="monospace" font-size="12" letter-spacing="2">03 / PROJECT</text>
+<text x="30" y="82" fill="#F1F3F7" font-family="Arial,sans-serif" font-size="29" font-weight="700">Relay</text>
+<text x="30" y="112" fill="#AEB6C4" font-family="Arial,sans-serif" font-size="16">Webhook ingestion, replay & live events</text>
+<text x="870" y="126" fill="#398BFF" font-family="monospace" font-size="13" text-anchor="end">EXPRESS  /  REDIS</text></svg>
